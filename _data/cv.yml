@@ -4,7 +4,7 @@ cv:
   email: yeray.santana@ulpgc.es
   location: Las Palmas de Gran Canaria, Spain
   image: ""
-  summary: Oceanógrafo especializado en eventos extremos marinos, impactos del cambio climático y tipos funcionales de fitoplancton. Trabajo con modelos acoplados físico-biogeoquímicos y modelos del sistema Tierra (PISCES, NEMO, ROMS).
+  summary: Oceanógrafo especializado en eventos extremos marinos, impactos del cambio climático y estructuras a meso y submesoscala. Trabajo con modelos acoplados físico-biogeoquímicos y modelos del sistema Tierra (PISCES, NEMO, ROMS).
 
   social_networks:
     - network: GitHub
@@ -100,7 +100,7 @@ cv:
       - name: "MASAGEH: Mesoscale And Submesoscale Activity in the La Gomera–El Hierro islands corridor"
         summary: Proyecto financiado por la Agencia Estatal de Investigación (AEI). Investigador principal (IP).
         highlights:
-          - Equipo - Hernández-Hernández, Gómez-Navarro, Barceló-Llul, Coca-Sáez, Kiko, Auger, Berthet.
+          - Equipo - Hernández-Hernández, N., Gómez-Navarro, L., Barceló-Llul, B., Coca-Sáez, J., Kiko, R., Auger, P-A., Berthet, S.
         start_date: 2025
         end_date: 2028
 
