@@ -9,8 +9,6 @@ cv:
   social_networks:
     - network: GitHub
       username: yeraysf
-    - network: LinkedIn
-      username: TODO
 
   sections:
     Education:
@@ -21,8 +19,6 @@ cv:
         studyType: PhD
         start_date: 2012
         end_date: 2017
-        score: ""
-        courses: ""
         highlights:
           - Dinámica del carbono orgánico y modelos acoplados físico-biogeoquímicos.
 
@@ -53,7 +49,7 @@ cv:
         location: Las Palmas de Gran Canaria, Spain
         start_date: 2024-11
         end_date: present
-        summary: Eventos extremos, impactos del cambio climático y tipos funcionales de fitoplancton.
+        summary: Eventos extremos, impactos del cambio climático y estructuras a meso y submesoscala.
 
       - company: CNRM, Météo-France
         position: Advanced Researcher
@@ -100,7 +96,7 @@ cv:
       - name: "MASAGEH: Mesoscale And Submesoscale Activity in the La Gomera–El Hierro islands corridor"
         summary: Proyecto financiado por la Agencia Estatal de Investigación (AEI). Investigador principal (IP).
         highlights:
-          - Equipo - Hernández-Hernández, N., Gómez-Navarro, L., Barceló-Llul, B., Coca-Sáez, J., Kiko, R., Auger, P-A., Berthet, S.
+          - "Equipo: Hernández-Hernández, N., Gómez-Navarro, L., Barceló-Llul, B., Coca-Sáez, J., Kiko, R., Auger, P.-A., Berthet, S."
         start_date: 2025
         end_date: 2028
 
@@ -114,8 +110,6 @@ cv:
           - et al.
         publisher: Communications Earth & Environment
         releaseDate: 2023
-        url: ""
-        summary: ""
 
       - title: Climate change impacts the vertical structure of marine ecosystem thermal ranges
         authors:
@@ -123,16 +117,12 @@ cv:
           - R. Séférian
         publisher: Nature Climate Change
         releaseDate: 2022
-        url: ""
-        summary: ""
 
       - title: Toward a less habitable ocean
         authors:
           - Y. Santana-Falcón
         publisher: Earth's Future
         releaseDate: 2024
-        url: ""
-        summary: ""
 
       - title: Comparing in situ and satellite-derived primary production estimates in the Canary Current upwelling region
         authors:
@@ -141,8 +131,6 @@ cv:
           - et al.
         publisher: Journal of Marine Systems
         releaseDate: 2025
-        url: ""
-        summary: ""
 
     Skills:
       - name: Programación y datos
@@ -167,7 +155,7 @@ cv:
     Interests:
       - name: Oceanografía
         icon: fa-solid fa-tag
-        keywords: "Eventos extremos, cambio climático, fitoplancton, ciclo del carbono, asimilación de datos"
+        keywords: "Eventos extremos, cambio climático, meso y submesoscala, ciclo del carbono, asimilación de datos"
 
     References:
       - name: Dr. Roland Séférian
